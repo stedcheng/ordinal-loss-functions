@@ -8,6 +8,7 @@ Ordinal classification is a machine learning framework where classes are ordered
 <ul>
     <li>PDF: Research paper</li>
     <li>Notebook: Codes for the data preprocessing, neural network, and evaluation</li>
+    <li><code>eucalyptus.arff</code>: Dataset used in the study</li>
 </ul>
 
 <h2>Credits</h2>
